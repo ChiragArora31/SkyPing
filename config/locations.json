@@ -1,0 +1,9 @@
+{
+    "pnq_airport": {
+        "name": "Pune Airport",
+        "lamin": 18.20,
+        "lamax": 19.00,
+        "lomin": 73.50,
+        "lomax": 74.50
+    }
+}
